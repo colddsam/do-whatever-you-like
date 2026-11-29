@@ -6,13 +6,13 @@
 
 <br>
 
-<a href="https://do-whatever-you-like.colddsam.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2600&pause=900&color=EB4A10&center=true&vCenter=true&width=640&lines=Edit+videos+on+a+timeline;Merge+and+compress+PDFs;Translate+text%2C+audio+and+video;Convert+almost+any+file;Analyze+WhatsApp+chats+in+any+language;Remove+background+noise+from+videos;Make+animated+charts+and+flowcharts;Track+your+period+privately;Download+Reels%2C+Shorts+and+videos;Free.+No+sign-up.+Nothing+to+install." alt="What you can do: merge PDFs, translate text audio and video, convert files, analyze WhatsApp chats, remove noise, make charts, track periods, download videos"></a>
+<a href="https://do-whatever-you-like.colddsam.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2600&pause=900&color=EB4A10&center=true&vCenter=true&width=640&lines=Edit+videos+on+a+timeline;Merge+and+compress+PDFs;Translate+text%2C+audio+and+video;Convert+almost+any+file;Analyze+WhatsApp+chats+in+any+language;Remove+background+noise+from+videos;Make+animated+charts+and+flowcharts;Check+any+product's+price+history;Track+your+period+privately;Download+Reels%2C+Shorts+and+videos;Free.+No+sign-up.+Nothing+to+install." alt="What you can do: merge PDFs, translate text audio and video, convert files, analyze WhatsApp chats, remove noise, make charts, track periods, download videos"></a>
 
 <br><br>
 
 <a href="https://do-whatever-you-like.colddsam.com"><img src="https://img.shields.io/badge/Open%20the%20site-do--whatever--you--like.colddsam.com-eb4a10?style=for-the-badge&labelColor=15140f" alt="Open the live site"></a>
 
-<img src="https://img.shields.io/badge/tools-162%20live-15140f?style=flat-square" alt="162 live tools">
+<img src="https://img.shields.io/badge/tools-163%20live-15140f?style=flat-square" alt="163 live tools">
 <img src="https://img.shields.io/badge/price-free-2f7d4f?style=flat-square" alt="Free">
 <img src="https://img.shields.io/badge/sign--up-not%20needed-57544a?style=flat-square" alt="No sign-up">
 <img src="https://img.shields.io/badge/watermarks-none-57544a?style=flat-square" alt="No watermarks">
@@ -45,9 +45,9 @@
 
 ## 👋 What is Do-Whatever-You-Like?
 
-**Do-Whatever-You-Like is a free website with 162 tools for everyday digital chores.**
+**Do-Whatever-You-Like is a free website with 163 tools for everyday digital chores.**
 
-Need to edit a video with captions and transitions, paste a block of text and check what's hiding in it, turn a PDF into Word, translate text, audio recordings or videos into another language, analyze an exported WhatsApp chat, shrink a photo, vectorise a logo to SVG, cut a song, clean up a noisy recording, format JSON, query a local SQLite or Parquet file, make a chart, split a trip bill, track your period privately, or download a Reel? Open the site, pick the tool, done.
+Need to check whether a product's price is really a deal, edit a video with captions and transitions, paste a block of text and check what's hiding in it, turn a PDF into Word, translate text, audio recordings or videos into another language, analyze an exported WhatsApp chat, shrink a photo, vectorise a logo to SVG, cut a song, clean up a noisy recording, format JSON, query a local SQLite or Parquet file, make a chart, split a trip bill, track your period privately, or download a Reel? Open the site, pick the tool, done.
 
 - **Free, for everyone.** No account, no sign-up, no watermark, no "pro" plan.
 - **Private by default.** Most tools run inside your browser, so your file never leaves your device. When a tool does need our server, your file is deleted as soon as you have the result.
@@ -74,7 +74,7 @@ Need to edit a video with captions and transitions, paste a block of text and ch
 
 ## 🗂️ What's inside
 
-162 live tools in 9 collections, one place per job: each tool covers every variant of its task (one hash generator for MD5, SHA and CRC; one document viewer for Word, Excel, PowerPoint, CSV and PDF). Click a name to open that collection on the site.
+163 live tools in 9 collections, one place per job: each tool covers every variant of its task (one hash generator for MD5, SHA and CRC; one document viewer for Word, Excel, PowerPoint, CSV and PDF). Click a name to open that collection on the site.
 
 | | Collection | What you can do | Tools |
 | :---: | :--- | :--- | :---: |
@@ -86,7 +86,7 @@ Need to edit a video with captions and transitions, paste a block of text and ch
 | 🎨 | [**Charts, fonts and colour**](https://do-whatever-you-like.colddsam.com/tools/category/design) | Animated charts, flowcharts, font checker and maker, colour picker & 50–950 scales, SVG optimizer, CSS Grid/Flexbox & UI generators | **10** |
 | ⬇️ | [**Media downloads**](https://do-whatever-you-like.colddsam.com/tools/category/downloads) | Save public YouTube, Instagram and Facebook videos, or just their sound | **3** |
 | 🎬 | [**Audio and video**](https://do-whatever-you-like.colddsam.com/tools/category/media) | A multi-track **video editor** (keyframes, effects, auto-captions, 4K export), trim & multi-cut on a waveform, remove noise, change volume, waveforms & spectrograms, record your screen, subtitles & caption translation, speech to text, GIFs | **11** |
-| 🧰 | [**Everyday utilities**](https://do-whatever-you-like.colddsam.com/tools/category/utilities) | Private period tracker, EMI/SIP/GST calculators, bill splitter, invoice & signature maker, QR codes, converters, clocks, passwords, device tests | **22** |
+| 🧰 | [**Everyday utilities**](https://do-whatever-you-like.colddsam.com/tools/category/utilities) | Price history & buy-or-wait checker, private period tracker, EMI/SIP/GST calculators, bill splitter, invoice & signature maker, QR codes, converters, clocks, passwords, device tests | **23** |
 
 <details>
 <summary><b>📋 The full list of every tool</b> (click to open)</summary>
@@ -248,9 +248,10 @@ Need to edit a video with captions and transitions, paste a block of text and ch
 </details>
 
 <details>
-<summary><b>🧰 Everyday utilities</b> — 22 tools</summary>
+<summary><b>🧰 Everyday utilities</b> — 23 tools</summary>
 <br>
 
+- [**Price history & buy-time checker**](https://do-whatever-you-like.colddsam.com/tools/price-history) — Paste a product link from Amazon, Flipkart, Walmart or almost any shop (or search) to see its price history, whether today's price is a real deal, and if you should buy now or wait for a sale in your country.
 - [**Period tracker**](https://do-whatever-you-like.colddsam.com/tools/period-tracker) — Track your period, see when the next one is due, and log symptoms and moods. Private: it never leaves your phone.
 - [**QR generator**](https://do-whatever-you-like.colddsam.com/tools/qr) — Turn links, Wi-Fi, contacts and more into a crisp QR code.
 - [**Scientific calculator**](https://do-whatever-you-like.colddsam.com/tools/scientific-calculator) — Trig, logs, powers, factorials, memory and history, with units too.
@@ -384,7 +385,7 @@ Need to edit a video with captions and transitions, paste a block of text and ch
 | 🔒 **Private by default** | If a tool can run in your browser, it does. If it needs the server, the file lives in a private folder for that one request and is deleted right after. |
 | 🧑‍🤝‍🧑 **Plain words** | Buttons say what they do ("Remove the noise", "Download 3 clean photos"). Errors say what went wrong and what to try. |
 | 🛡️ **Safe by default** | Every uploaded file is checked by its real contents before anything opens it. A program renamed to `.pdf` is turned away. |
-| 🎨 **One design** | Every page follows one design system (`frontend/DESIGN.md`), so all 162 tools feel like one product. |
+| 🎨 **One design** | Every page follows one design system (`frontend/DESIGN.md`), so all 163 tools feel like one product. |
 | 🧩 **Built to grow** | One registry lists every tool; most new tools are one line plus one engine. That's how the site grew so fast. |
 
 ---
@@ -609,6 +610,29 @@ Code lives in `frontend/src/features/video-studio/` (`lib/` timeline and keyfram
 
 ---
 
+### 🏷️ Price history & buy-time checker
+
+At [`/tools/price-history`](https://do-whatever-you-like.colddsam.com/tools/price-history). Paste a product link from any shop (or search by name) and get the price over time plus a plain **buy now / fair price / wait** verdict, built entirely on free data.
+
+| Area | What's there |
+| :--- | :--- |
+| **Any shop** | Reads the product from the page's own schema.org data (JSON-LD, microdata, meta tags), which most shops publish for search engines, with dedicated readers for **Amazon** (all 22 storefronts, including archived layouts), **Flipkart**, **Walmart** and **Shopify** stores (`/products/<handle>.js`). 120+ shops in 55 countries are known by name; any other shop is placed by its domain or currency. Share links with tracking (`utm_`, `ref`, `th`, `lid`…) are cleaned so one product is one history. |
+| **Price history** | Past prices come from the **Internet Archive's Wayback Machine** (free, no key): the CDX index lists every saved copy of the page (and of the shop's own canonical address for it, e.g. Amazon's `/Product-Name/dp/ASIN`); one a **week** for the last four months and one a month before that is read, so new products get a history too. A fast 503 from the index is retried once, and the availability API takes over when the index is down. Copies are read a few at a time so the chart fills in live and each call fits Vercel's 60 s limit. When a listing has fewer than 6 prices, archived prices of the **same model and size on its other listings** (another colour or seller, found by the comparison) are borrowed, kept within ±25% of today's price and marked as such. **Amazon products** also get Amazon's own **daily** price chart (Keepa's public chart image), shown first when saved history is thin. Optional shared history (free Upstash Redis) keeps every price anyone sees. |
+| **Buy or wait** | A deterministic score (no AI, no paid API) from where today's price sits between the lowest and highest, how it compares with the usual (median) price, how many months were cheaper, the recent trend, **upcoming sales in the shopper's country**, **new-model launches** and **the same product cheaper on another listing** ("Cheaper elsewhere: ₹47,750 on Flipkart" beats "buy now"). Every reason is shown, with a price worth waiting for and a confidence level. |
+| **Sale calendar** | Black Friday & Cyber Monday, Prime Day and Prime Big Deal Days, Big Billion Days & Great Indian Festival (tied to Diwali), Republic and Independence Day sales, Singles' Day 11.11, 12.12, 9.9, 618, Boxing Day, European winter and summer sales, El Buen Fin, Hot Sale, Presidents'/Memorial/Labor Day, back-to-school, Super Bowl TV deals, Australia's EOFY and Ramadan & Eid sales. Dates are **computed for any year** (nth-weekday rules; lunar festivals from tables to 2035), so the calendar never goes stale. "Remind me" saves an `.ics` calendar event. |
+| **Fake discounts** | Flags a crossed-out MRP / "was" price the product never sold for in its history, and states the real saving against the usual price. |
+| **Your country** | The country comes from Vercel's edge header (changeable, remembered). The tool says whether the shop sells there, lists delivery there, may ship (with import duties) or doesn't, and links searches on shops in your country. Prices are converted with free rates (ExchangeRate-API, Frankfurter/ECB fallback). |
+| **Search** | Searches the shops themselves (Amazon in your country, Flipkart, Walmart; no paid search API), ranks results by how well the name matches (model codes like `wh-1000xm5` kept whole, numbers matched as whole words) and **opens the closest match's history straight away**; the results stay listed, marked with the one shown and the lowest price, so another can be picked. A new search or link replaces the product shown. |
+| **Compare prices** | Every product is looked up on the other shops in your country and matched as the same product only when its model words, screen size and price fit: accessories (cases, screen guards), other models (Plus, Pro, Neo…) and prices under half or over double are left out, and other storage/RAM sizes are listed separately as **other versions**. Rows show the price, your currency and the difference, with a button to open that listing's history. |
+| **Blocked shops** | Some shops (Best Buy, Croma, Walmart product pages) refuse servers. History still loads, the name is read from the link, today's price can be typed in, or the **Price check bookmarklet** reads the price in the shopper's own browser and opens the tool with it. |
+| **Keep track** | Watchlist with target prices in `localStorage` (no account), "Check all" re-reads every product, CSV export, share links (`?url=` and `?q=` open straight to a result), and a table view of every price for screen readers. |
+
+**What uses the server:** reading the product page (SSRF-safe: public addresses only, checked on every redirect, 8 MB cap, no cookies), the archive and rate lookups, and shop search: small JSON under `/api/v1/price`, no files written. Advice is a guide, not financial advice: prices can change at any moment.
+
+Code lives in `backend/app/services/price/` (`stores.py` shops & countries, `extract.py` product reader, `net.py` safe fetcher, `archive.py` Wayback, `search.py`, `history_store.py`) and `frontend/src/lib/price-tracker.ts` (analysis, sale calendar, watchlist), with the workspace in `frontend/src/components/tools/utilities/price-tracker.tsx`.
+
+---
+
 ## 🔒 Privacy and safety
 
 | Promise | How it's kept |
@@ -716,6 +740,8 @@ Then open **http://localhost:3000**.
 | `PDF_CACHE_TTL_SECONDS` | How long a PDF upload is kept for multi-step PDF tools. | `1800` |
 | `IMAGE_UPSCALE_MAX_INPUT_PIXELS` | Upscaling time follows the pixels the AI sees (~36 s per megapixel on one CPU core, for 2× and 4× alike). Bigger pictures are reduced to this before the AI pass, then the result is resized to the size asked for. | `4000000` (Render: `500000`) |
 | `SONGID_GROQ_API_KEY` / `SONGID_GEMINI_API_KEY` | Keys for the song finder. Any Groq or Gemini key already set (`TRANSCRIBE_`, `TRANSLATE_`, `STUDIO_`, `MUSIC_`) is reused, so nothing extra is needed. Groq hears the words (Whisper) and names songs; Gemini is the fallback and listens to hums. Without either, the tool says it isn't set up. | (empty) |
+| `PRICE_REDIS_REST_URL` / `PRICE_REDIS_REST_TOKEN` | Optional free [Upstash Redis](https://upstash.com) database for the price history tool: every price anyone sees is kept (one small hash per product), so history grows daily and survives restarts. `UPSTASH_REDIS_REST_URL`/`_TOKEN` also work. Without it, prices seen are kept in memory until the server restarts. | (empty) |
+| `PRICE_FETCH_TIMEOUT` / `PRICE_ARCHIVE_MAX_SNAPSHOTS` | How long to wait for a shop page; how many archived copies (one a month) to read for past prices. | `18` / `36` |
 | `STUDIO_GEMINI_API_KEY` | Optional free [Gemini key](https://aistudio.google.com/apikey) for the video editor's AI Director. | (empty) |
 | `STUDIO_GROQ_API_KEY` | Optional Groq key for the AI Director (fallback). An existing `TRANSLATE_`/`TRANSCRIBE_GROQ_API_KEY` is reused automatically. Without any key, the editor's built-in commands are used. | (empty) |
 | `STUDIO_GEMINI_MODEL` / `STUDIO_PROXY_MAX_MB` | Gemini model for the Director; largest file the font/stock proxy passes on. | `gemini-flash-lite-latest` / `200` |
@@ -783,6 +809,7 @@ Everything new is checked end to end with real files before it ships.
 | API client logic | Node (TypeScript) | 46 checks: Digest (RFC 2617), OAuth 1.0 (Twitter's documented signature), AWS SigV4 (AWS test suite), Hawk (spec example), JWT (jwt.io), cURL parsing (bash and Windows cmd), Postman v2.1 round trip, OpenAPI 3/HAR/environment import, OpenAPI export, variables and dynamic variables, cookies, SSE parsing, Handlebars templates, mock matching, 25 code generators, generated tests, GraphQL builder |
 | API client (browser) | Playwright in headless Chrome | A 36-step audit that opens every panel, dialog and view on desktop and phone and fails on any console error or React warning · 11 checks for environments (an env-only variable stays unresolved with no environment and the response says so; the runner follows the active environment), quick search, set as variable, copy as cURL, duplicate, typing into the empty key/value row, closing unsaved work, saving from history and the phone menu · 28 checks against live public APIs: params and pre-request scripts, timings and TLS popovers, JSON POST setting a collection variable, path variables, Basic and Digest auth, form-data and urlencoded bodies, GraphQL with introspection, cURL pasted into the URL bar, code snippets, sandboxed scripts (JSON schema, CryptoJS, lodash, async `pm.sendRequest`, a failing test, the visualizer), a runaway script stopped at the time limit, console search and network rows, Save-as, save-as-example feeding a mock server, the runner (3 requests × 2 iterations), OpenAPI import, environments with masked secrets, WebSocket echo, live server-sent events with Stop, share-link round trip, generated docs, no page errors, phone/tablet/laptop layouts without overflow, the old address redirect |
 | Song finder | in-process ASGI tests + Node + Chrome | Auth required; empty, one-word, nonsense and invalid input; misheard, romanised-Hindi (spelling variants, joined/split compounds, pasted multi-line verses), Spanish and title-only lyric searches, including songs the AI doesn't know (found by hook and rare-word search in LRCLIB), verified against real lyrics (invented songs dropped, compilations de-duplicated, the matching line picked out); spoken clip → Whisper → the right song; hummed tune → on-device YIN notes (repeated notes, legato, vibrato, low voices, 22–48 kHz) → melody guess in ~8 s; silence, too-short, disguised and wrong-type files refused with clear messages; temp folder empty afterwards; preview playback and YouTube embed; no overflow at 360/768 px |
+| Price history | in-process ASGI tests + Node + Chrome | `backend/scripts/check_price.py` (72 checks): amounts in 13 formats (Indian lakh grouping, EU decimals, Swiss apostrophes, IDR/JPY), JSON-LD with @graph, offer lists, strikethrough prices, delivery countries and trailing commas, meta tags, Amazon's current and archived layouts and the currency it shows visitors abroad, Flipkart's listing price (not add-on bundles), canonical links, robot-check and AWS WAF pages, product keys, shop and country lookup, reach, weekly/monthly archive sampling, search matching, SSRF refusals, auth and validation on every endpoint; `--live` reads real Amazon, Flipkart and Myntra pages, short links (`amzn.in/d/…`), shop search, Wayback history and rates · `frontend/scripts/test-price-tracker.ts` (65 checks): sale dates across years, buy/wait verdicts, cheaper-elsewhere, fake discounts, trends, same-product matching on real listing names (iPhone 15 vs 15 Plus vs 17, 13″ vs 15″ MacBook, 512 GB vs 1 TB, accessories), compare queries, Keepa chart links, currency, `.ics` and the bookmarklet · Chrome: an `amzn.in` short link with Amazon's daily chart and a cheaper colour found, Flipkart history (35 archived copies, weekly samples for a new listing), two searches and two links in a row without clearing, watchlist, blocked-shop path, no overflow at 375 px |
 | Music studio server helpers | in-process ASGI tests | Auth required, input validation, song plans from Groq and Gemini (sanitised genres, instruments, chords, bars fitted to the length), Hindi lyrics, lyric writer, fall-through when a model is retired or over quota |
 | Music studio DSP | Node (TypeScript) | FFT round trip, YIN pitch, WSOLA stretch, pitch shift, auto-tune to the chromatic and major scales, BS.1770 loudness against reference values (±0.01 LU), tempo (95/120 BPM), key, noise reduction, harmonic/percussive split, melody transcription |
 | Music studio (browser) | Playwright in headless Chrome | 54 checks: isolation, playback reaching the meters, WAV/MP3 export, piano roll, step sequencer, undo, loops, sound effects, microphone recording, every audio edit, stems, tempo/key, bounce, backing tracks, AI song with sung vocal (92% of notes within 0.6 semitone of the melody), image to music, AI lyrics, text to speech, auto-duck, loudness export within 0.05 LU of target, MIDI and `.dwylsong` round trips, templates, musical typing and MIDI recording, hum to MIDI, tuner, MusicGen on the device, phone and tablet layouts · every instrument and kit calibrated to −20/−18 LUFS |
@@ -1073,6 +1100,22 @@ Run the backend scripts from `backend/` with the virtual environment's Python. B
 
 </details>
 
+<details>
+<summary><b>Price history</b> — 7 endpoints</summary>
+<br>
+
+| Method | Endpoint | What it does |
+| :--- | :--- | :--- |
+| `GET` | `/api/v1/price/capabilities` | Countries, known shops, and whether shared history (Redis) is on |
+| `POST` | `/api/v1/price/lookup` | `{url, country}` → the product, today's price, "was" price, stock, where it can be bought, and known history |
+| `POST` | `/api/v1/price/search` | `{query, country}` → products from shops in that country (ranked by name match) plus search links for other local shops |
+| `POST` | `/api/v1/price/archive/index` | `{url}` → the Wayback Machine's saved copies of the page, one a month |
+| `POST` | `/api/v1/price/archive/prices` | `{url, snapshots[≤6], reference_price}` → the price in each copy (other variants and currencies dropped) |
+| `GET` | `/api/v1/price/fx?base=USD` | Exchange rates, cached 6 hours |
+| `POST` | `/api/v1/price/refresh` | Re-reads the least recently seen products, for an optional free cron (e.g. cron-job.org) to keep shared history growing |
+
+</details>
+
 ---
 
 ## ➕ Adding a new tool
@@ -1141,7 +1184,7 @@ do-whatever-you-like/
         └── lib/
             ├── blog.ts                  # Typed journal posts, TOC/reading-time helpers and media metadata
             ├── tools.ts                 # The registry of every tool (and SERVER_HEAVY_TOOL_IDS Beta markers)
-            ├── tool-search.ts           # Natural-language task & intent search engine across all 162 tools
+            ├── tool-search.ts           # Natural-language task & intent search engine across all 163 tools
             ├── utilities/catalog.ts     # Developer, Text, Everyday and Design pages as data
             ├── charts.ts flowchart.ts period.ts whatsapp.ts three-loader.ts # Client tool engines & 3D loader
             ├── translate.ts             # Translator API client, direct-ticket streaming & speech helpers

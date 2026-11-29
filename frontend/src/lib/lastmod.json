@@ -1,11 +1,11 @@
 {
  "/": {
-  "hash": "d32b0bbba2087d11",
-  "date": "2026-11-27"
+  "hash": "7800ccf0923f5a69",
+  "date": "2026-11-29"
  },
  "/tools": {
-  "hash": "88e0b79eae94e751",
-  "date": "2026-11-21"
+  "hash": "a4e59950c81ccb2b",
+  "date": "2026-11-29"
  },
  "/blog": {
   "hash": "eaab484323d0b1fb",
@@ -44,8 +44,8 @@
   "date": "2026-11-27"
  },
  "/tools/category/utilities": {
-  "hash": "308ed587c46d9f88",
-  "date": "2026-11-27"
+  "hash": "4f85d7090e409570",
+  "date": "2026-11-29"
  },
  "/tools/youtube": {
   "hash": "3586d5a8197cd496",
@@ -146,6 +146,10 @@
  "/tools/period-tracker": {
   "hash": "b9b5de92db630b62",
   "date": "2026-11-14"
+ },
+ "/tools/price-history": {
+  "hash": "c57fe47c8c925469",
+  "date": "2026-11-29"
  },
  "/tools/translator": {
   "hash": "359b0c3d964b471b",

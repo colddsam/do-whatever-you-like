@@ -15,6 +15,7 @@ const ROTATE_MS = 4200;
  * the registry are dropped (see `news` below), so a removed tool never shows up here.
  */
 const headlines = [
+  { tag: "New", text: "Price history for any product: buy now or wait?", tool: "price-history" },
   { tag: "New", text: "Hum or sing it: find any song, its lyrics & video", tool: "song-finder" },
   { tag: "New", text: "Word, Excel & PowerPoint editors in your browser", tool: "word-editor" },
   { tag: "New", text: "Make songs with AI in the music studio", tool: "music-studio" },

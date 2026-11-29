@@ -39,6 +39,23 @@ const RETAIN_PDF = "Your PDF is kept on our server for 30 minutes after you last
 const RIGHTS = "Only download content you own or have permission to use. The tool works with public posts only: nothing private, paywalled or behind a login.";
 
 const GUIDES: Record<string, Guide> = {
+  "price-history": {
+    intro: [
+      "Price history & buy-time checker tells you whether today's price is actually good. Paste a product link from Amazon (any country), Flipkart, Myntra, Walmart, a Shopify store or most other shops, or search by name, and you get the product's price over time, its lowest and usual price, and a plain verdict: buy now, a fair price, or wait.",
+      "Past prices come from copies of the product page saved by the Internet Archive, often going back years, plus prices seen on this site. The verdict weighs where today's price sits in that history, the recent trend, how often it has been cheaper, whether the crossed-out \"was\" price was ever real, the next big sale in your country (Black Friday, Prime Day, Big Billion Days, Singles' Day, Boxing Day and more, with dates worked out for every year) and new-model launches such as September's iPhones.",
+      "Pick the country you shop in and it also tells you whether the shop sells or delivers there, with links to shops near you that do, and converts prices into your currency. Add products to a watchlist with a target price; it stays on your device, with no account.",
+    ],
+    faqs: [
+      { q: "Which shops does it work with?", a: "Any shop whose product pages can be opened: Amazon in every country, Flipkart, Myntra, Walmart, Shopify stores and the many shops that publish standard product data for search engines. A few shops block automated visits; for those, past prices still load, you can type today's price yourself, or use the Price check bookmark, which reads the price in your own browser." },
+      { q: "Where does the price history come from?", a: "From saved copies of the product's page in the Internet Archive's Wayback Machine (weekly for recent months, monthly before that), plus prices visitors have seen on this site. When a listing has few saved prices, archived prices of the same model and size on its other listings are added and marked. Amazon products also show Amazon's own daily price chart. New or niche products may still have little history, and the page says how sure the advice is." },
+      { q: "Does it compare prices across shops?", a: "Yes. Every product is looked up on other shops in your country and matched only when it's the same model and size (accessories, other models and other storage sizes are kept apart). If the same product is noticeably cheaper on another listing, the verdict says so first." },
+      { q: "How does it decide between buy now and wait?", a: "It scores today's price against the product's own history (lowest, usual and highest price, and how many months it was cheaper), the recent trend, any upcoming sale in your country that usually cuts prices for that kind of product, and expected new-model launches. Every reason is listed, along with a price worth waiting for." },
+      { q: "Can it tell if a discount is fake?", a: "Yes. If the shop shows a crossed-out MRP or \"was\" price that the product never sold for in the history we have, it says so and shows the real saving against the usual price." },
+      { q: "Does it know whether I can buy it in my country?", a: "It compares where the shop sells with the country you pick (found automatically, and changeable), reads any delivery countries the shop lists, and says whether it's sold there, may ship with import duties, or isn't available, with links to search shops near you." },
+      { q: "Is it free, and is anything about me saved?", a: "It's free with no sign-up. Only the product link is sent to our server to read the page. Your watchlist and target prices are saved in your browser, on this device only." },
+    ],
+    see: ["currency-converter", "gst-percentage-calculator", "emi-sip-calculator", "bill-splitter"],
+  },
   "video-editor": {
     intro: [
       "Video editor is a free, all-in-one editing, colour-grading and VFX studio that runs entirely in your browser. Build multi-track timelines with Premiere's own trim tools (razor, ripple, roll, slip, slide, rate stretch), Adjustment layers, Track Mattes (Alpha & Luma), 17 blend modes and markers. You can even open raw edit files straight from Premiere Pro (.prproj, XMEML, FCPXML, EDL), CapCut (.capcut / draft_content.json) and After Effects (.aep, .aepx, Lottie), then relink your local footage on this device.",

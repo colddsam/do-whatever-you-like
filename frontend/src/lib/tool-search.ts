@@ -534,6 +534,15 @@ type IntentRule = {
 const INTENT_RULES: IntentRule[] = [
   {
     phrases: [
+      "price history", "price tracker", "track price", "track a price", "price drop", "price alert", "when to buy", "best time to buy", "buy now or wait",
+      "good deal", "good price", "fake discount", "real discount", "lowest price", "amazon price", "flipkart price", "camelcamelcamel", "keepa",
+      "price chart", "price graph", "is it cheaper", "should i buy", "sale price", "deal checker", "compare prices",
+    ],
+    boostIds: ["price-history"],
+    reason: "Shows a product's price history and whether to buy now or wait",
+  },
+  {
+    phrases: [
       "what song is this", "whats this song", "what is this song", "name of this song", "name of the song", "find a song", "find song",
       "identify song", "identify a song", "song identifier", "recognize song", "recognise song", "shazam", "hum a song", "hum to search",
       "humming", "sing to search", "song by lyrics", "song from lyrics", "find lyrics", "lyrics finder", "search lyrics", "song stuck in my head",

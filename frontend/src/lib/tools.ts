@@ -1,4 +1,5 @@
 import {
+  TrendingDown,
   MicVocal,
   Webhook,
   Music4,
@@ -1019,6 +1020,7 @@ export function wherePrivacy(tool: Tool): string | undefined {
   if (tool.kind === "link") return "Fetched on our server, deleted once sent";
   if (tool.id === "audio-to-text") return "On our server or Groq's Whisper, then deleted";
   if (tool.id === "song-finder") return "Clips go to our server and Groq's Whisper, then deleted at once";
+  if (tool.id === "price-history") return "Only the product link is sent; your watchlist stays on this device";
   if (tool.id === "pdf" || tool.family === "pdf") return "On our server, deleted within 30 min";
   if (tool.id === "color-picker") return "Pictures stay on your device; documents are deleted after";
   return "On our server, deleted once done";
@@ -1768,6 +1770,38 @@ const rawTools: Tool[] = [
     ],
   },
   {
+    id: "price-history",
+    name: "Price history & buy-time checker",
+    category: "Utilities",
+    group: "Calculate & convert",
+    seoTitle: "Price History Checker: Track Any Product's Price & Know When to Buy — Free",
+    description: "Paste a product link from Amazon, Flipkart, Walmart or almost any shop (or search) to see its price history, whether today's price is a real deal, and if you should buy now or wait for a sale in your country.",
+    status: "live",
+    icon: TrendingDown,
+    kind: "link",
+    takes: "A product link from any online shop, or the product's name",
+    gives: "Its price history chart, lowest and usual price, a buy-now-or-wait verdict, the next sales where you live, and whether it's sold in your country",
+    limit: "Past prices depend on the Internet Archive's saved copies",
+    steps: ["Paste a link or search", "We check its history", "Buy now or wait"],
+    keywords: [
+      "price history", "price tracker", "price history checker", "amazon price history", "flipkart price history", "price drop alert", "price alert",
+      "when to buy", "best time to buy", "buy now or wait", "is this a good deal", "is this a good price", "fake discount", "real discount", "mrp check",
+      "camelcamelcamel", "keepa", "keepa alternative", "camelcamelcamel alternative", "pricehistory", "price graph", "price chart", "lowest price",
+      "all time low price", "price comparison", "compare prices", "deal checker", "black friday deals", "prime day", "big billion days", "great indian festival",
+      "price watch", "wishlist price", "walmart price history", "ebay price history", "online shopping", "shopping assistant", "price prediction",
+    ],
+    features: [
+      "Works with links from Amazon (every country), Flipkart, Myntra, Walmart, Shopify stores and most shops that publish product data",
+      "Price history chart going back years, from the Internet Archive's saved copies of the page",
+      "A clear verdict: buy now, a fair price, or wait, with the reasons and a price worth waiting for",
+      "Spots fake discounts: a crossed-out “was” price the product never actually sold for",
+      "Knows the big sales where you live (Black Friday, Prime Day, Big Billion Days, Singles' Day, Boxing Day and more) and new-model launches",
+      "Tells you if the shop sells or ships to your country, and links shops near you that do",
+      "Search by name: the closest match's history opens at once, and the same product's price is compared across shops in your country",
+      "Watchlist with target prices, sale reminders for your calendar, CSV export and share links: free, no sign-up",
+    ],
+  },
+  {
     id: "translator",
     name: "Translator",
     category: "Text",
@@ -2047,6 +2081,8 @@ export const exampleTasks = [
   "turn a video into mp3",
   "transcribe a voice recording",
   "what song is this",
+  "is this a good price",
+  "is this a good price",
   "merge two pdfs",
   "convert a pdf to word",
   "compress a video",
@@ -2176,10 +2212,10 @@ export const CLUSTERS: Cluster[] = [
     name: "Everyday",
     title: "Everyday utilities",
     noun: "utility",
-    blurb: "A private period tracker, converters, clocks and timers, passwords and privacy, QR codes, and device checks.",
+    blurb: "A private period tracker, a price history & buy-time checker, converters, clocks and timers, passwords and privacy, QR codes, and device checks.",
     icon: Monitor,
     groups: EVERYDAY_GROUPS,
-    featured: ["period-tracker", "unit-converter", "qr", "password-generator", "world-clock", "age-calculator", "stopwatch", "emi-sip-calculator"],
+    featured: ["period-tracker", "price-history", "unit-converter", "qr", "password-generator", "world-clock", "age-calculator", "stopwatch", "emi-sip-calculator"],
   },
 ];
 

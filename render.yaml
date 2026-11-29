@@ -111,6 +111,15 @@ services:
         sync: false
       - key: SONGID_GEMINI_API_KEY
         sync: false
+      # Price history & buy-time checker (/tools/price-history). Works with nothing set: today's price is
+      # read from the shop's page, past prices from the Internet Archive (free, no key). Optional: a free
+      # Upstash Redis database (https://upstash.com, REST URL + token) keeps every price anyone sees, so
+      # products build a daily history that survives restarts. A free cron (cron-job.org) may POST
+      # /api/v1/price/refresh (with the Bearer token) daily to re-check the least recently seen products.
+      - key: PRICE_REDIS_REST_URL
+        sync: false
+      - key: PRICE_REDIS_REST_TOKEN
+        sync: false
       # Optional: if YouTube starts answering "Sign in to confirm you're not a bot" (it does that to
       # some cloud IP ranges), add a cookies.txt from a signed-in browser as cookies_youtube.txt.
       - key: YOUTUBE_COOKIE_FILE_PATH
