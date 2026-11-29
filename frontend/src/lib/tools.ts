@@ -1775,6 +1775,8 @@ const rawTools: Tool[] = [
     category: "Utilities",
     group: "Calculate & convert",
     seoTitle: "Price History Checker: Track Any Product's Price & Know When to Buy — Free",
+    // Chart, verdict and comparison need the room: the workspace spans the page, the spec sheet goes under it.
+    wide: true,
     description: "Paste a product link from Amazon, Flipkart, Walmart or almost any shop (or search) to see its price history, whether today's price is a real deal, and if you should buy now or wait for a sale in your country.",
     status: "live",
     icon: TrendingDown,

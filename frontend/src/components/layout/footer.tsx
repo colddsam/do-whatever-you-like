@@ -39,27 +39,33 @@ export function Footer() {
     <footer className="mt-auto border-t border-line">
       <Container className="pt-16">
         <div className="grid gap-12 md:grid-cols-12">
-          <div className="md:col-span-5">
+          {/* A column, not inline items: the email and the badge each get their own line at every width. */}
+          <div className="flex flex-col items-start md:col-span-5">
             <Logo />
             <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-ink-2">
               One place to do whatever you need. Paste, pick, done.
             </p>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="mt-3 inline-block py-1 text-[15px] text-ink-2 underline decoration-line underline-offset-4 transition-colors hover:text-ink hover:decoration-ink">
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="mt-3 max-w-full break-all py-1 text-[15px] text-ink-2 underline decoration-line underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
+            >
               {CONTACT_EMAIL}
             </a>
             <a
               href="https://www.saashub.com/do-whatever-you-like?utm_source=badge&utm_campaign=badge&utm_content=do-whatever-you-like&badge_variant=color&badge_kind=approved"
               target="_blank"
-              rel="noopener"
-              className="mt-6 inline-block transition-opacity hover:opacity-85"
+              rel="noopener noreferrer"
+              aria-label="Do-Whatever-You-Like is approved on SaaSHub"
+              className="mt-5 block rounded-sm transition-opacity hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1"
-                alt="Do-Whatever-You-Like badge"
+                alt="Approved on SaaSHub"
                 width={150}
                 height={50}
                 loading="lazy"
+                className="block h-[50px] w-[150px]"
               />
             </a>
           </div>
